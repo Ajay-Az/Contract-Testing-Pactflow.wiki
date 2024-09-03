@@ -36,3 +36,12 @@ Difference between Consumer Driven Contract Testing and Bi-Directional Contract 
                                                Context: When you can’t do Pact or code-based contract tests for example,
                                                         black-box testing required or no access to code.
                                                When you can BYO tools and extract further value from existing investments
+
+Terminologies:
+--> Consumer: An application uses the functionality or data from another application to do its job. For applications that use HTTP, the consumer is always the application that initiates the HTTP request (for example, the web front end), regardless of the direction of data flow. For applications that use queues, the consumer is the application that reads the message from the queue.
+--> Provider: An application (often called a service) that provides functionality or data for other applications to use, often via an API. For HTTP applications, the provider is the application that returns the response. For applications that use queues, the provider (also called the producer) is the application that writes the messages to the queue.
+--> A consumer contract is a collection of interactions that describe how the Consumer expects the Provider to behave. Each Consumer will have its own unique consumer contract for each Provider.
+--> A provider contract specifies the Provider's capability. It will take the form of an OpenAPI document.
+--> Cross-contract validation or contract comparison: the process by which PactFlow confirms that the consumer contract is a valid subset of a provider contract. For example, it will ensure that all request/responses defined in a pact file and valid resources and match the schemas in a provider OAS file.
+
+
